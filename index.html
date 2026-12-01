@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أوردرات | دليل المتاجر المشاركة ونسب الخصم</title>
+  <link rel="icon" type="image/jpeg" href="ordarat-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #052b42;
+      --navy-mid: #0a3c5a;
+      --navy-dark: #031d2e;
+      --primary: #f16125;
+      --primary-hover: #d85119;
+      --primary-soft: #fff2ec;
+      --primary-border: #ffd6c4;
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --logo-bg: #f7f7f7;
+      --border: #e2e8f0;
+      --text: #052b42;
+      --text-muted: #5b7083;
+      --accent: #0f9d58;
+      --accent-soft: #eafaf1;
+      --accent-border: #b7ebc9;
+      --shadow-sm: 0 2px 6px rgba(5, 43, 66, 0.05);
+      --shadow-md: 0 12px 28px -6px rgba(5, 43, 66, 0.1), 0 4px 10px -4px rgba(5, 43, 66, 0.05);
+      --shadow-lg: 0 24px 48px -12px rgba(5, 43, 66, 0.22);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: "Cairo", "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Header / Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 55%, var(--navy-mid) 100%);
+      color: #fff;
+      padding: 2.25rem 1.5rem 2.75rem;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 4px solid var(--primary);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 12% 20%, rgba(241, 97, 37, 0.22), transparent 42%),
+        radial-gradient(circle at 88% 85%, rgba(255, 255, 255, 0.08), transparent 45%);
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(241, 97, 37, 0.16);
+      border: 1px solid rgba(241, 97, 37, 0.45);
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #ffb899;
+      margin-bottom: 0.75rem;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--primary);
+      display: inline-block;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.65rem, 3vw, 2.4rem);
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero p {
+      color: #cbd8e3;
+      font-size: 1rem;
+      max-width: 620px;
+    }
+
+    .stats-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(10px);
+      border-radius: 14px;
+      padding: 0.85rem 1.25rem;
+      min-width: 132px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 1.55rem;
+      font-weight: 900;
+      line-height: 1.2;
+      color: #fff;
+    }
+
+    .stat-value.highlight {
+      color: #ff8e5e;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: #cbd8e3;
+      font-weight: 600;
+    }
+
+    /* Standalone App Logo Spotlight */
+    .app-spotlight-wrap {
+      max-width: 1320px;
+      margin: -1.45rem auto 0;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .app-spotlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 22px;
+      box-shadow: var(--shadow-md);
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .app-spotlight-main {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex: 1 1 360px;
+      min-width: 0;
+    }
+
+    .app-logo-frame {
+      width: 112px;
+      height: 112px;
+      flex-shrink: 0;
+      background: var(--logo-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 0.45rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-in;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .app-logo-frame:hover {
+      transform: scale(1.03);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .app-logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    .app-meta {
+      min-width: 0;
+    }
+
+    .app-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 0.22rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.45rem;
+    }
+
+    .app-meta h2 {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .app-meta p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    .app-spotlight-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background: var(--surface);
+      color: var(--navy);
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 0.56rem 1.05rem;
+      border-radius: 11px;
+      cursor: pointer;
+      transition: border-color 0.18s ease, background 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--navy);
+      background: var(--surface-alt);
+    }
+
+    /* Controls Bar */
+    .controls-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(246, 248, 250, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+      margin-top: 1.25rem;
+    }
+
+    .controls-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 260px;
+      max-width: 480px;
+      width: 100%;
+    }
+
+    .search-box svg {
+      position: absolute;
+      right: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 0.7rem 2.75rem 0.7rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-box input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(241, 97, 37, 0.16);
+    }
+
+    .status-filters {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .pill-btn.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(5, 43, 66, 0.22);
+    }
+
+    .categories-row {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding-bottom: 0.25rem;
+      scrollbar-width: thin;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* Main Grid */
+    main {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 3.5rem;
+    }
+
+    .results-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 1.15rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+      gap: 1.35rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #cbd5e1;
+    }
+
+    .logo-stage {
+      position: relative;
+      height: 220px;
+      background:
+        linear-gradient(45deg, #f1f5f9 25%, transparent 25%),
+        linear-gradient(-45deg, #f1f5f9 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #f1f5f9 75%),
+        linear-gradient(-45deg, transparent 75%, #f1f5f9 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+      background-color: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      cursor: zoom-in;
+    }
+
+    .logo-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 10px;
+      transition: transform 0.25s ease;
+    }
+
+    .card:hover .logo-stage img {
+      transform: scale(1.03);
+    }
+
+    .discount-ribbon {
+      position: absolute;
+      top: 0.85rem;
+      right: 0.85rem;
+      padding: 0.32rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 4px 12px rgba(5, 43, 66, 0.16);
+      z-index: 2;
+    }
+
+    .discount-ribbon.has-discount {
+      background: linear-gradient(135deg, var(--primary), #e04d12);
+      color: #fff;
+    }
+
+    .discount-ribbon.partner-only {
+      background: rgba(5, 43, 66, 0.88);
+      color: #fff;
+      font-size: 0.78rem;
+    }
+
+    .zoom-hint {
+      position: absolute;
+      bottom: 0.65rem;
+      left: 0.65rem;
+      background: rgba(5, 43, 66, 0.8);
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.22rem 0.6rem;
+      border-radius: 8px;
+      opacity: 0;
+      transition: opacity 0.2s;
+      pointer-events: none;
+    }
+
+    .logo-stage:hover .zoom-hint {
+      opacity: 1;
+    }
+
+    .card-body {
+      padding: 1.05rem 1.15rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .store-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .store-name {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.35;
+    }
+
+    .store-subtitle {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .category-tag {
+      display: inline-block;
+      background: #eef3f7;
+      color: var(--navy);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.22rem 0.65rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .discount-pill-inline {
+      font-size: 0.88rem;
+      font-weight: 800;
+      padding: 0.4rem 0.8rem;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .discount-pill-inline.active {
+      background: var(--primary-soft);
+      color: var(--primary-hover);
+      border: 1px solid var(--primary-border);
+    }
+
+    .discount-pill-inline.partner-only {
+      background: #f1f5f9;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 0.54rem 1.05rem;
+      border-radius: 11px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+      box-shadow: 0 4px 12px rgba(241, 97, 37, 0.26);
+      white-space: nowrap;
+    }
+
+    .download-btn:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(241, 97, 37, 0.34);
+    }
+
+    .download-btn:active {
+      transform: translateY(0);
+    }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 4rem 1.5rem;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--text-muted);
+      display: none;
+    }
+
+    /* Lightbox Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 29, 46, 0.82);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border-radius: 22px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 92dvh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      animation: popIn 0.2s ease;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-header {
+      padding: 1rem 1.35rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-shrink: 0;
+    }
+
+    .modal-close {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      font-size: 1.25rem;
+      cursor: pointer;
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .modal-image-wrap {
+      background: #f1f5f9;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 auto;
+      min-height: 180px;
+      overflow: auto;
+    }
+
+    .modal-image-wrap img {
+      max-width: 100%;
+      max-height: 55vh;
+      object-fit: contain;
+      border-radius: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .modal-footer {
+      padding: 1rem 1.35rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      background: var(--surface-alt);
+      flex-shrink: 0;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .modal-specs {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    @media (max-width: 900px) {
+      .hero-top {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .stat-card {
+        min-width: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 1.5rem 1rem 2.15rem;
+      }
+      .hero p {
+        font-size: 0.9rem;
+      }
+      .stats-grid {
+        gap: 0.55rem;
+      }
+      .stat-card {
+        padding: 0.65rem 0.5rem;
+        border-radius: 12px;
+      }
+      .stat-value {
+        font-size: 1.25rem;
+      }
+      .stat-label {
+        font-size: 0.72rem;
+      }
+      .app-spotlight-wrap {
+        padding: 0 1rem;
+        margin-top: -1.15rem;
+      }
+      .app-spotlight {
+        padding: 1rem;
+        border-radius: 18px;
+      }
+      .app-spotlight-main {
+        flex: 1 1 100%;
+        gap: 0.9rem;
+      }
+      .app-logo-frame {
+        width: 84px;
+        height: 84px;
+      }
+      .app-meta h2 {
+        font-size: 1.1rem;
+      }
+      .app-spotlight-actions {
+        width: 100%;
+      }
+      .app-spotlight-actions .btn-outline,
+      .app-spotlight-actions .download-btn {
+        flex: 1 1 auto;
+      }
+      .controls-wrapper {
+        position: static;
+        padding: 0.85rem 1rem;
+      }
+      .search-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .search-box {
+        max-width: 100%;
+      }
+      .status-filters {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 0.2rem;
+        -webkit-overflow-scrolling: touch;
+      }
+      main {
+        padding: 1.1rem 1rem 2.5rem;
+      }
+      .grid {
+        gap: 1rem;
+      }
+      .logo-stage {
+        height: 190px;
+      }
+      .modal-backdrop {
+        padding: 0.75rem;
+      }
+      .modal-header,
+      .modal-footer {
+        padding: 0.85rem 1rem;
+      }
+      .modal-image-wrap {
+        padding: 1rem;
+      }
+      .modal-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .app-spotlight-main {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .card-footer {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .discount-pill-inline {
+        justify-content: center;
+      }
+      .download-btn {
+        width: 100%;
+        min-height: 42px;
+      }
+      .modal-actions .download-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <span class="brand-badge"><span class="brand-dot"></span> أوردرات • Ordarat Partners</span>
+          <h1>شركاء أوردرات ونسب الخصم</h1>
+          <p>مكتبة اللوجوهات الرسمية للمتاجر المشاركة في تطبيق أوردرات بالجودة الأصلية الكاملة مع نسبة الخصم والتحميل المباشر.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value" id="statTotal">0</div>
+            <div class="stat-label">إجمالي المتاجر</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value highlight" id="statActive">0</div>
+            <div class="stat-label">متاجر بخصم</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="statMax">0%</div>
+            <div class="stat-label">أعلى خصم</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Standalone App Logo Card -->
+  <section class="app-spotlight-wrap" aria-label="لوجو التطبيق الرسمي">
+    <div class="app-spotlight">
+      <div class="app-spotlight-main">
+        <div class="app-logo-frame" id="appLogoPreview" title="اضغط لمعاينة لوجو التطبيق بالحجم الكامل">
+          <img id="appLogoImg" src="ordarat-logo.jpg" alt="لوجو تطبيق أوردرات Ordarat" />
+        </div>
+        <div class="app-meta">
+          <span class="app-pill" id="appBadge">لوجو التطبيق الرسمي</span>
+          <h2 id="appName">أوردرات — Ordarat</h2>
+          <p id="appSubtitle">الشعار الرسمي لتطبيق أوردرات — مستقل عن المتاجر ومتاح للمعاينة والتحميل بالجودة الأصلية الكاملة.</p>
+        </div>
+      </div>
+      <div class="app-spotlight-actions">
+        <button type="button" class="btn-outline" id="appZoomBtn">معاينة كاملة</button>
+        <a class="download-btn" id="appDownloadBtn" href="ordarat-logo.jpg" download="Ordarat-App-Logo.jpg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          تحميل لوجو التطبيق
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="controls-wrapper">
+    <div class="controls-inner">
+      <div class="search-row">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="ابحث باسم المتجر أو الفئة..." />
+        </div>
+        <div class="status-filters" id="statusFilters">
+          <button class="pill-btn active" data-status="all">الكل</button>
+          <button class="pill-btn" data-status="with-discount">متاجر بخصم</button>
+          <button class="pill-btn" data-status="partner-only">بدون نسبة محددة</button>
+        </div>
+      </div>
+      <div class="categories-row" id="categoryFilters"></div>
+    </div>
+  </section>
+
+  <main>
+    <div class="results-meta">
+      <span id="resultsCount">جاري التحميل...</span>
+      <span>اضغط على أي لوجو للمعاينة بالحجم الكامل</span>
+    </div>
+
+    <div class="grid" id="storesGrid"></div>
+
+    <div class="empty-state" id="emptyState">
+      <h3>لا توجد متاجر مطابقة للبحث</h3>
+      <p>جرب تغيير كلمة البحث أو اختيار تصنيف آخر.</p>
+    </div>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="previewModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle" style="font-size:1.15rem; font-weight:800;"></h3>
+          <span id="modalSubtitle" style="font-size:0.85rem; color:var(--text-muted);"></span>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="إغلاق">&times;</button>
+      </div>
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-footer">
+        <div class="modal-specs" id="modalSpecs">الجودة الأصلية الكاملة</div>
+        <div class="modal-actions">
+          <span class="discount-pill-inline" id="modalDiscount"></span>
+          <a class="download-btn" id="modalDownload" href="#" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            تحميل بالجودة الكاملة
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="stores.js"></script>
+  <script>
+    (function () {
+      const appInfo = window.APP_INFO || {
+        name: "أوردرات — Ordarat",
+        badge: "لوجو التطبيق الرسمي",
+        subtitle: "الشعار الرسمي لتطبيق أوردرات",
+        image: "ordarat-logo.jpg"
+      };
+      const stores = Array.isArray(window.PARTNER_STORES) ? window.PARTNER_STORES : [];
+
+      const grid = document.getElementById("storesGrid");
+      const emptyState = document.getElementById("emptyState");
+      const searchInput = document.getElementById("searchInput");
+      const categoryFiltersEl = document.getElementById("categoryFilters");
+      const statusFiltersEl = document.getElementById("statusFilters");
+      const resultsCountEl = document.getElementById("resultsCount");
+
+      const statTotalEl = document.getElementById("statTotal");
+      const statActiveEl = document.getElementById("statActive");
+      const statMaxEl = document.getElementById("statMax");
+
+      const appLogoPreview = document.getElementById("appLogoPreview");
+      const appZoomBtn = document.getElementById("appZoomBtn");
+      const appLogoImg = document.getElementById("appLogoImg");
+      const appNameEl = document.getElementById("appName");
+      const appBadgeEl = document.getElementById("appBadge");
+      const appSubtitleEl = document.getElementById("appSubtitle");
+      const appDownloadBtn = document.getElementById("appDownloadBtn");
+
+      const modal = document.getElementById("previewModal");
+      const modalTitle = document.getElementById("modalTitle");
+      const modalSubtitle = document.getElementById("modalSubtitle");
+      const modalImage = document.getElementById("modalImage");
+      const modalSpecs = document.getElementById("modalSpecs");
+      const modalDiscount = document.getElementById("modalDiscount");
+      const modalDownload = document.getElementById("modalDownload");
+      const modalClose = document.getElementById("modalClose");
+
+      let activeCategory = "الكل";
+      let activeStatus = "all";
+      let searchQuery = "";
+
+      function initAppCard() {
+        appLogoImg.src = appInfo.image;
+        appNameEl.textContent = appInfo.name;
+        appBadgeEl.textContent = appInfo.badge;
+        appSubtitleEl.textContent = appInfo.subtitle;
+        appDownloadBtn.href = appInfo.image;
+        appDownloadBtn.setAttribute("download", "Ordarat-App-Logo.jpg");
+
+        const openAppModal = () => openModal({
+          name: appInfo.name,
+          subtitle: appInfo.subtitle,
+          category: appInfo.badge,
+          image: appInfo.image,
+          discount: null,
+          isAppLogo: true
+        });
+        appLogoPreview.addEventListener("click", openAppModal);
+        appZoomBtn.addEventListener("click", openAppModal);
+      }
+
+      function formatDiscount(discount) {
+        if (discount === null || discount === undefined) return null;
+        const raw = String(discount).trim();
+        if (!raw) return null;
+        if (typeof discount === "number" || /^\d+(\.\d+)?$/.test(raw)) {
+          return `خصم ${raw}%`;
+        }
+        return raw.startsWith("خصم") ? raw : `خصم ${raw}`;
+      }
+
+      function numericDiscount(discount) {
+        if (typeof discount === "number") return discount;
+        if (typeof discount === "string") {
+          const match = discount.match(/\d+(\.\d+)?/);
+          return match ? parseFloat(match[0]) : 0;
+        }
+        return 0;
+      }
+
+      function safeDownloadName(item) {
+        if (item.isAppLogo) return "Ordarat-App-Logo.jpg";
+        const extMatch = item.image.match(/\.[a-zA-Z0-9]+$/);
+        const ext = extMatch ? extMatch[0] : ".jpg";
+        const cleanName = item.name.replace(/[\\/:*?"<>|]/g, "-").trim();
+        return `${cleanName}${ext}`;
+      }
+
+      function updateStats() {
+        statTotalEl.textContent = stores.length;
+        const active = stores.filter((s) => formatDiscount(s.discount) !== null);
+        statActiveEl.textContent = active.length;
+        const maxVal = active.reduce((acc, s) => Math.max(acc, numericDiscount(s.discount)), 0);
+        statMaxEl.textContent = `${maxVal}%`;
+      }
+
+      function renderCategories() {
+        const categories = ["الكل", ...new Set(stores.map((s) => s.category))];
+        categoryFiltersEl.innerHTML = "";
+        categories.forEach((cat) => {
+          const btn = document.createElement("button");
+          btn.className = "pill-btn" + (cat === activeCategory ? " active" : "");
+          btn.textContent = cat;
+          btn.addEventListener("click", () => {
+            activeCategory = cat;
+            renderCategories();
+            renderGrid();
+          });
+          categoryFiltersEl.appendChild(btn);
+        });
+      }
+
+      function openModal(item) {
+        modalTitle.textContent = item.name;
+        modalSubtitle.textContent = item.isAppLogo
+          ? item.category
+          : `${item.subtitle ? item.subtitle + " • " : ""}${item.category}`;
+        modalImage.src = item.image;
+        modalImage.alt = item.name;
+        modalSpecs.textContent = "جاري قراءة الأبعاد الأصلية...";
+
+        modalImage.onload = function () {
+          modalSpecs.textContent = `الأبعاد الأصلية: ${modalImage.naturalWidth} × ${modalImage.naturalHeight} بكسل • الملف: ${item.image}`;
+        };
+
+        if (item.isAppLogo) {
+          modalDiscount.className = "discount-pill-inline active";
+          modalDiscount.textContent = "لوجو التطبيق الرسمي";
+        } else {
+          const discText = formatDiscount(item.discount);
+          if (discText) {
+            modalDiscount.className = "discount-pill-inline active";
+            modalDiscount.textContent = discText;
+          } else {
+            modalDiscount.className = "discount-pill-inline partner-only";
+            modalDiscount.textContent = "متجر شريك";
+          }
+        }
+
+        modalDownload.href = item.image;
+        modalDownload.setAttribute("download", safeDownloadName(item));
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+      }
+
+      function closeModal() {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+      }
+
+      function renderGrid() {
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = stores.filter((store) => {
+          if (activeCategory !== "الكل" && store.category !== activeCategory) return false;
+          const hasDisc = formatDiscount(store.discount) !== null;
+          if (activeStatus === "with-discount" && !hasDisc) return false;
+          if (activeStatus === "partner-only" && hasDisc) return false;
+          if (q) {
+            const hay = `${store.name} ${store.subtitle || ""} ${store.category} ${store.image}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        resultsCountEl.textContent = `عرض ${filtered.length} من أصل ${stores.length} متجر`;
+        grid.innerHTML = "";
+
+        if (filtered.length === 0) {
+          emptyState.style.display = "block";
+          return;
+        }
+        emptyState.style.display = "none";
+
+        filtered.forEach((store) => {
+          const discText = formatDiscount(store.discount);
+          const card = document.createElement("article");
+          card.className = "card";
+
+          const stage = document.createElement("div");
+          stage.className = "logo-stage";
+          stage.addEventListener("click", () => openModal(store));
+
+          const img = document.createElement("img");
+          img.src = store.image;
+          img.alt = store.name;
+          img.loading = "lazy";
+          stage.appendChild(img);
+
+          const ribbon = document.createElement("div");
+          ribbon.className = "discount-ribbon " + (discText ? "has-discount" : "partner-only");
+          ribbon.textContent = discText || "متجر شريك";
+          stage.appendChild(ribbon);
+
+          const zoomHint = document.createElement("div");
+          zoomHint.className = "zoom-hint";
+          zoomHint.textContent = "معاينة كاملة";
+          stage.appendChild(zoomHint);
+
+          const body = document.createElement("div");
+          body.className = "card-body";
+
+          const header = document.createElement("div");
+          header.className = "store-header";
+
+          const titleWrap = document.createElement("div");
+          const h2 = document.createElement("h2");
+          h2.className = "store-name";
+          h2.textContent = store.name;
+          titleWrap.appendChild(h2);
+
+          if (store.subtitle) {
+            const sub = document.createElement("div");
+            sub.className = "store-subtitle";
+            sub.textContent = store.subtitle;
+            titleWrap.appendChild(sub);
+          }
+
+          const catTag = document.createElement("span");
+          catTag.className = "category-tag";
+          catTag.textContent = store.category;
+
+          header.appendChild(titleWrap);
+          header.appendChild(catTag);
+
+          const footer = document.createElement("div");
+          footer.className = "card-footer";
+
+          const discInline = document.createElement("span");
+          discInline.className = "discount-pill-inline " + (discText ? "active" : "partner-only");
+          discInline.textContent = discText || "بدون نسبة محددة";
+
+          const dlBtn = document.createElement("a");
+          dlBtn.className = "download-btn";
+          dlBtn.href = store.image;
+          dlBtn.setAttribute("download", safeDownloadName(store));
+          dlBtn.innerHTML = `
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            تحميل اللوجو
+          `;
+
+          footer.appendChild(discInline);
+          footer.appendChild(dlBtn);
+
+          body.appendChild(header);
+          body.appendChild(footer);
+          card.appendChild(stage);
+          card.appendChild(body);
+          grid.appendChild(card);
+        });
+      }
+
+      searchInput.addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        renderGrid();
+      });
+
+      statusFiltersEl.addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill-btn");
+        if (!btn) return;
+        statusFiltersEl.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeStatus = btn.dataset.status;
+        renderGrid();
+      });
+
+      modalClose.addEventListener("click", closeModal);
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeModal();
+      });
+
+      initAppCard();
+      updateStats();
+      renderCategories();
+      renderGrid();
+    })();
+  </script>
+</body>
+</html>
